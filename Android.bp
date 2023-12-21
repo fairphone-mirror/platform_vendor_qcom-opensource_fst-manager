@@ -1,3 +1,6 @@
+soong_namespace {
+}
+
 PKG_CONFIG = ["pkg-config"]
 
 LOCAL_INCLUDES = ["."]
